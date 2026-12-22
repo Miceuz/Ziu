@@ -2,4 +2,8 @@
     <string name="app_name">Žiū</string>
     <string name="open">Open PDF</string>
     <string name="cant_open">Can\'t open this PDF</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="saved_downloads">Saved to Downloads</string>
+    <string name="cant_save">Can\'t save this PDF</string>
 </resources>
